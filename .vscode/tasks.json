@@ -1,0 +1,29 @@
+{
+"version": "2.0.0",
+"tasks": [
+{
+"label": "Create venv",
+"type": "shell",
+"command": "python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt",
+"presentation": { "reveal": "always" }
+},
+{
+"label": "Build index",
+"type": "shell",
+"command": "python src/ingest.py --build-index",
+"presentation": { "reveal": "always" }
+},
+{
+"label": "Run eval",
+"type": "shell",
+"command": "python src/eval_runner.py --experiment experiments/default.json",
+"presentation": { "reveal": "always" }
+},
+{
+"label": "Run benchmark",
+"type": "shell",
+"command": "python src/benchmark.py --config experiments/bench.json",
+"presentation": { "reveal": "always" }
+}
+]
+}

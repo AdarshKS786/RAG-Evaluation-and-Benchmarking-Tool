@@ -1,0 +1,9 @@
+{
+  "id": "default",
+  "dataset": "data/squad_v2/dev.jsonl",
+  "index_dir": "data/faiss_index",
+  "retriever": "faiss-sbert",
+  "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+  "reader": "hf",
+  "top_k": 5
+}

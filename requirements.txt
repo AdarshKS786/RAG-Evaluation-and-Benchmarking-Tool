@@ -1,0 +1,22 @@
+ # Core
+numpy
+pandas
+tqdm
+scikit-learn
+python-dotenv
+click
+# Embeddings
+sentence-transformers
+transformers
+# Indexing/Retrieval
+faiss-cpu
+chromadb
+rank_bm25
+# Utilities
+pyyaml
+datasets
+uvicorn
+# Optional
+openai
+requests
+psutil  
